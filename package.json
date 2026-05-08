@@ -1,0 +1,15 @@
+{
+  "name": "ai-doro-pet",
+  "productName": "AI Doro 桌宠",
+  "version": "0.1.0",
+  "description": "Doro 桃乐丝 AI 桌面宠物 MVP",
+  "main": "src/main.js",
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "start": "npx --yes electron@33.2.0 .",
+    "start:safe": "npx --yes electron@33.2.0 . --disable-gpu --disable-software-rasterizer",
+    "electron:reinstall": "powershell -NoProfile -Command \"Get-Process electron -ErrorAction SilentlyContinue | Stop-Process -Force; Remove-Item -Recurse -Force node_modules\\electron -ErrorAction SilentlyContinue; npm install electron@33.2.0 --save-dev --foreground-scripts\""
+  },
+  "devDependencies": {}
+}

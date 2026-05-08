@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doro 对话</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <h1>Doro 对话</h1>
+      <p class="hint">仅支持本地 <strong>Ollama</strong>，无需 API Key。安装后执行 <code>ollama pull</code> 拉取模型即可。</p>
+    </header>
+
+    <section class="settings">
+      <label class="row"><span>Ollama 地址</span><input id="ollamaBase" type="text" spellcheck="false" /></label>
+      <label class="row"><span>模型名</span><input id="ollamaModel" type="text" spellcheck="false" /></label>
+      <label class="row">
+        <span>同步气泡字数</span>
+        <input id="mirrorChars" type="number" min="0" max="200" step="1" title="0 表示不在桌宠气泡显示摘要" />
+      </label>
+      <button type="button" id="btn-save-cfg" class="btn secondary">保存设置</button>
+    </section>
+
+    <section class="chat">
+      <div id="log" class="log"></div>
+      <div class="composer">
+        <textarea id="input" rows="3" placeholder="和 Doro 说点什么…（Enter 发送，Shift+Enter 换行）"></textarea>
+        <div class="actions">
+          <button type="button" id="btn-clear" class="btn secondary">清空对话</button>
+          <button type="button" id="btn-send" class="btn primary">发送</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <button type="button" id="link-ollama" class="link">Ollama 官网</button>
+    </footer>
+
+    <script src="./chat.js"></script>
+  </body>
+</html>

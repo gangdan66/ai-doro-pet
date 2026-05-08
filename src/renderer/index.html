@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' file: data:; script-src 'self'; style-src 'self' 'unsafe-inline'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Doro</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="root">
+      <div id="pet-stage" class="pet-stage">
+        <div id="pet-wrap" class="pet-wrap">
+          <img id="pet-img" class="pet-img hidden" alt="Doro" draggable="false" />
+          <canvas id="pet-canvas" width="220" height="260"></canvas>
+          <div id="bubble" class="bubble hidden"></div>
+        </div>
+      </div>
+      <div id="hud" class="hud">
+        <span id="mode-label">穿透模式</span>
+      </div>
+    </div>
+    <script src="./renderer.js"></script>
+  </body>
+</html>
